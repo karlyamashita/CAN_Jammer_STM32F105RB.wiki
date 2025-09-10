@@ -13,9 +13,6 @@ What this CAN Jammer will help with:
 
 <img width="800" height="476" alt="Image" src="https://github.com/user-attachments/assets/4630f861-c643-40c4-b6f8-72c802f6ca54" />
 
-### SWD header
-<img width="400" height="656" alt="Image" src="https://github.com/user-attachments/assets/33eb07dc-eff8-4ee6-873e-59642ad3c16c" />
-
 ### Firmware
 The CAN Jammer firmware is based off the STM32F105RB microcontroller using a 8MHz external crystal.
 * Main system clock is 72MHz.
@@ -27,6 +24,8 @@ The CAN Jammer firmware is based off the STM32F105RB microcontroller using a 8MH
 * The USB clock is the standard 48MHz
   * The USB data is queued in a similar fashion like the CAN messages.
 
+### SWD header
+<img width="400" height="656" alt="Image" src="https://github.com/user-attachments/assets/33eb07dc-eff8-4ee6-873e-59642ad3c16c" />
 
 ### Software
 The CAN Jammer uses the [CAN-X](https://github.com/karlyamashita/CAN-X) software, which is in development stage.
