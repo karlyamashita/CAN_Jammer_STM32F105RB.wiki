@@ -30,4 +30,4 @@ The CAN Jammer firmware is based off the STM32F105RB microcontroller using a 8MH
 ### Software
 The CAN Jammer uses the [CAN-X](https://github.com/karlyamashita/CAN-X) software, which is in development stage.
 
-<img height="645" alt="Image" src="https://github.com/user-attachments/assets/419b0f39-6e82-470f-82ea-d41375a7a207" />
+<img alt="Image" src="https://github.com/user-attachments/assets/419b0f39-6e82-470f-82ea-d41375a7a207" />
