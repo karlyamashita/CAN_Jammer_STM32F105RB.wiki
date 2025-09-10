@@ -11,7 +11,7 @@ What this CAN Jammer will help with:
 * You can override certain bytes with hardcoded bytes.
 * You can send CAN messages to either CAN1 or CAN2 side, isolated from the opposite side.
 
-<img width="800" height="476" alt="Image" src="https://github.com/user-attachments/assets/4630f861-c643-40c4-b6f8-72c802f6ca54" />
+<img height="476" alt="Image" src="https://github.com/user-attachments/assets/4630f861-c643-40c4-b6f8-72c802f6ca54" />
 
 ### Firmware
 The CAN Jammer firmware is based off the STM32F105RB microcontroller using a 8MHz external crystal.
@@ -25,9 +25,9 @@ The CAN Jammer firmware is based off the STM32F105RB microcontroller using a 8MH
   * The USB data is queued in a similar fashion like the CAN messages.
 
 ### SWD header
-<img width="400" height="656" alt="Image" src="https://github.com/user-attachments/assets/33eb07dc-eff8-4ee6-873e-59642ad3c16c" />
+<img height="656" alt="Image" src="https://github.com/user-attachments/assets/33eb07dc-eff8-4ee6-873e-59642ad3c16c" />
 
 ### Software
 The CAN Jammer uses the [CAN-X](https://github.com/karlyamashita/CAN-X) software, which is in development stage.
 
-<img width="1173" height="645" alt="Image" src="https://github.com/user-attachments/assets/419b0f39-6e82-470f-82ea-d41375a7a207" />
+<img height="645" alt="Image" src="https://github.com/user-attachments/assets/419b0f39-6e82-470f-82ea-d41375a7a207" />
