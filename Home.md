@@ -11,5 +11,19 @@ What this CAN Jammer will help with:
 * You can override certain bytes with hardcoded bytes.
 * You can send CAN messages to either CAN1 or CAN2 side, isolated from the opposite side.
 
-
 <img width="800" height="476" alt="Image" src="https://github.com/user-attachments/assets/4630f861-c643-40c4-b6f8-72c802f6ca54" />
+
+### Firmware
+The CAN Jammer firmware is based off the STM32F105RB microcontroller using a 8MHz external crystal.
+* Main system clock is 72MHz.
+* APB1 clock is at max 36MHz.
+* Uses only FIFO0 for CAN receive.
+  * The firmware uses a queue buffer for the CAN messges which is very efficient in buffering the CAN messages.
+* Uses a queue for CAN Tx messages.
+  * Even if the 3 Tx mailboxes are full, the queue will efficiently buffer and then send the CAN messages when any of the mailboxes are empty.
+* The USB clock is the standard 48MHz
+  * The USB data is queued in a similar fashion like the CAN messages.
+
+
+### Software
+The CAN Jammer uses the [CAN-X](https://github.com/karlyamashita/CAN-X) software, which is in development stage.
