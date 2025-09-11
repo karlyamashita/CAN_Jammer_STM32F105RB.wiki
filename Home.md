@@ -24,6 +24,9 @@ The CAN Jammer firmware is based off the STM32F105RB microcontroller using a 8MH
 * The USB clock is the standard 48MHz
   * The USB data is queued in a similar fashion like the CAN messages.
 
+### Hardware
+I'm using a USBCAN-2A. I read on Hackaday.io that someone bought one and it had a STM32F407VET6. Unfortunately, mine came with an GD32F105RB by Gigadevice. I wrote the FW for a STM32F105RB in STM32CubeIDE as I read that the code should run on the GD32F105RB with no issues. I tried programming the GD32F105RB with the hex file, but it did not run. I ended up replacing it with an STM32F105RB in which the code ran just fine.
+
 ### SWD header
 <img alt="Image" src="https://github.com/user-attachments/assets/33eb07dc-eff8-4ee6-873e-59642ad3c16c" />
 
