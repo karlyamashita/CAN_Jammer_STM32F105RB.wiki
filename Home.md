@@ -27,7 +27,7 @@ The CAN Jammer firmware is based off the STM32F105RB microcontroller using a 8MH
 ### Hardware
 I'm using a USBCAN-2A. I read on Hackaday.io that someone bought one and it had a STM32F407VET6. Unfortunately, mine came with an GD32F105RB by Gigadevice. I wrote the FW for a STM32F105RB in STM32CubeIDE as I read that the code should run on the GD32F105RB with no issues. I tried programming the GD32F105RB with the hex file, but it did not run. I ended up replacing it with an STM32F105RB in which the code ran just fine.
 
-<img width="1400" height="504" alt="Image" src="https://github.com/user-attachments/assets/6f29a5ad-f88d-4a6a-a328-99a703d3165c" />
+<img alt="Image" src="https://github.com/user-attachments/assets/6f29a5ad-f88d-4a6a-a328-99a703d3165c" />
 
 ### SWD header
 The pinout is shown in the picture. You can use an ST-LinkV2 to program it.
