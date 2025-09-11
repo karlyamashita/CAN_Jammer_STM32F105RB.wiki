@@ -4,7 +4,7 @@ Welcome to the CAN_Jammer_STM32F105RB wiki!
 The CAN Jammer is in development stage. Currently the FW will relay CAN messages back and forth between CAN1 and CAN2. Currently in CAN-X, you can view which side the messages are coming in from, CAN1 or CAN2. I'm still working on CAN-X software to block/pass and bit/byte manipulate. 
 
 ## Description
-The CAN Jammer is a CAN hacking device that acts as a gateway between the Target Node and the rest of the Nodes in a CAN bus network. Usually with other CAN sniffers, you would be tapping into the CAN bus and monitoring all CAN messages. If you don't know which CAN ID the nodes are sending, then you can't determine what CAN messages the Target Node is sending. 
+The CAN Jammer is a CAN hacking device that acts as a gateway between the Target Node and the rest of the Nodes in a CAN bus network. Usually with other CAN sniffers, you would be tapping into the CAN bus and monitoring all CAN messages. If you don't know which CAN ID the nodes are sending, then you can't determine what CAN messages the Target Node is sending. Unless you unplug the target device and plug it in to see what new CAN messages there are, but that doesn't guarantee new CAN messages are from the target device. Some other node could be responding to the Target device.
 
 What this CAN Jammer will help with:
 * It displays which side the CAN messages are coming from, CAN1 or CAN2.
