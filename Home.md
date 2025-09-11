@@ -30,7 +30,7 @@ I'm using a USBCAN-2A. I read on Hackaday.io that someone bought one and it had 
 <img alt="Image" src="https://github.com/user-attachments/assets/6f29a5ad-f88d-4a6a-a328-99a703d3165c" />
 
 ### SWD header
-The pinout is shown in the picture. You can use an ST-LinkV2 to program it.
+The pinout is shown in the picture. You can use an ST-LinkV2 to program it. I soldered a 5 pin connector to the PCB.
 
 <img alt="Image" src="https://github.com/user-attachments/assets/33eb07dc-eff8-4ee6-873e-59642ad3c16c" />
 
