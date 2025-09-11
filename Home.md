@@ -16,6 +16,11 @@ What this CAN Jammer will help with:
 
 <img alt="Image" src="https://github.com/user-attachments/assets/4630f861-c643-40c4-b6f8-72c802f6ca54" />
 
+### Example screen shot
+Here is an example where CAN1 is the Radio side and CAN2 is the vehicle side. Of course in the real vehicle environment there will be many messages but here I am simulating a handful of CAN messages. So it's simple to know what ID's that the radio is sending.
+
+<img width="875" height="200" alt="Image" src="https://github.com/user-attachments/assets/22e0ac3b-0854-4624-9137-8b44e754274e" />
+
 ### Firmware
 The CAN Jammer firmware is based off the STM32F105RB microcontroller using a 8MHz external crystal.
 * Main system clock is 72MHz.
