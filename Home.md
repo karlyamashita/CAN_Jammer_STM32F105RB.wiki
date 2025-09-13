@@ -3,7 +3,7 @@ Welcome to the CAN_Jammer_STM32F105RB wiki!
 ### Early development stage
 The CAN Jammer is in development stage. Currently the FW will relay CAN messages back and forth between CAN1 and CAN2. Currently in CAN-X, you can view which side the messages are coming in from, CAN1 or CAN2. I'm still working on CAN-X software to block/pass and bit/byte manipulate. 
 
-#### Looking for dual CAN bus adapters
+### *** Manufacturers *** 
 I'm looking for manufacturers that have dual CAN bus devices with one STM32 that allow users to flash their own Firmware on it. 
 
 ## Description
