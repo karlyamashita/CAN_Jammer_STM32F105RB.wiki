@@ -50,5 +50,4 @@ The pinout is shown in the picture. You can use an ST-LinkV2 to program it. I so
 ### Software
 The CAN Jammer uses the [CAN-X](https://github.com/karlyamashita/CAN-X) software, which is in development stage.
 
-<img alt="Image" src="https://github.com/user-attachments/assets/419b0f39-6e82-470f-82ea-d41375a7a207" />
 <img alt="Image" src="https://github.com/user-attachments/assets/828fc378-fd89-4d93-ab4e-f53daafe2a36" />
