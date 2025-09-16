@@ -19,7 +19,7 @@ What this CAN Jammer will help with:
 * You can select which bytes you want to override with specific byte values.
 * You can send CAN messages to either CAN1 or CAN2 side, isolated from the opposite side.
 
-<img alt="Image" src="https://github.com/user-attachments/assets/4630f861-c643-40c4-b6f8-72c802f6ca54" />
+<img width="1024" height="609" alt="Image" src="https://github.com/user-attachments/assets/9419c315-3baa-4cbc-ba5d-8452d9d5ef27" />
 
 ### Example screen shot
 Here is an example where CAN1 is the Radio side and CAN2 is the vehicle side. Of course in the real vehicle environment there will be many messages but here I am simulating a handful of CAN messages. Because we know the Radio is on CAN1 side, we can see all the ID's that it is sending.
