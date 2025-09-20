@@ -6,6 +6,9 @@ The CAN Jammer is in development stage. Currently the FW will relay CAN messages
 ### *** Manufacturers *** 
 I'm looking for manufacturers that have dual CAN bus devices with one STM32 that allow users to flash their own Firmware on it. 
 
+### USBCAN-X2
+Since it is hard to find a vendor that sells a dual CAN bus interface with an STM32, I decided to create an open source solution called the [USBCAN-X2](https://github.com/karlyamashita/USBCAN-X2).
+
 ## Description
 The CAN Jammer is a CAN hacking device that acts as a gateway between the Target Node and the rest of the Nodes in a CAN bus network. Yes, you do have to cut the wires and splice the CAN Jammer in between. 
 
