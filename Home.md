@@ -10,7 +10,7 @@ I'm looking for manufacturers that have dual CAN bus devices with one STM32 that
 `Update 09/21/2025` <br>
 I found another Dual CAN analyzer that is a [PCAN Dual Open Source](https://github.com/karlyamashita/CAN_Jammer_STM32F405RG) adapter that uses an STM32F405. 
 
->### USBCAN-X2
+### USBCAN-X2
 >Since it is hard to find a vendor that sells a dual CAN bus interface with an STM32, I decided to create an open source solution called the [USBCAN-X2](https://github.com/karlyamashita/USBCAN-X2). This one uses a STM32g491CE and has dual FDCAN controllers.
 
 ## Description
