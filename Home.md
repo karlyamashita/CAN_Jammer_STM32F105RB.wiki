@@ -10,8 +10,8 @@ I'm looking for manufacturers that have dual CAN bus devices with one STM32 that
 `Update 09/21/2025` <br>
 I found another Dual CAN analyzer that is a PCAN Dual Open Source adapter that uses an STM32F405. I've already created the [CAN_Jammer_STM32F405RG](https://github.com/karlyamashita/CAN_Jammer_STM32F405RG) project and ported this code over to it.
 
-### USBCAN-X2 in development
-Since it is hard to find a vendor that sells a dual CAN bus interface with an STM32, I decided to create an open source solution called the [USBCAN-X2](https://github.com/karlyamashita/USBCAN-X2). This one uses a STM32g491CE and has dual FDCAN controllers.
+### In Development `USBCAN-X2`
+Since it is hard to find a vendor that sells a dual CAN bus interface with an STM32, I decided to create an open source solution called the [USBCAN-X2](https://github.com/karlyamashita/USBCAN-X2). This one uses a STM32G491CE and has dual FDCAN controllers.
 
 ## Description
 The CAN Jammer is a CAN hacking device that acts as a gateway between the Target Node and the rest of the Nodes in a CAN bus network. Yes, you do have to cut the wires and splice the CAN Jammer in between. 
