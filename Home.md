@@ -1,5 +1,7 @@
 Welcome to the CAN_Jammer_STM32F105RB wiki!
 
+>Note: Since it is hard to find a `USBCAN-2A` with an STM32F105 Microcontroller, I am moving over to the `PCAN Open Source` which uses the STM32F405RG. <br>Follow the project [here](https://github.com/karlyamashita/CAN_Jammer_STM32F405RG).
+
 ### Early development stage
 The CAN Jammer is in development stage. Currently the FW will relay CAN messages back and forth between CAN1 and CAN2. Currently in CAN-X, you can view which side the messages are coming in from, CAN1 or CAN2. I'm still working on CAN-X software to block/pass and bit/byte manipulate. 
 
